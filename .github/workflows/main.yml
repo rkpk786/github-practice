@@ -1,0 +1,18 @@
+name: Hellow world
+
+on: 
+  workflow_dispatch: 
+
+jobs:
+  myfirstjob:
+    name: my hello world
+    runs-on: ubuntu-latest
+    steps:
+      - name: miss u all
+        env:
+          MY_VAR: Hi there! My name is
+          FIRST_NAME: rahul
+          MIDDLE_NAME: singh
+          LAST_NAME: lovely
+        run: |
+          echo $MY_VAR $FIRST_NAME $MIDDLE_NAME $LAST_NAME.
